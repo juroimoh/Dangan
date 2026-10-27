@@ -1,5 +1,4 @@
-> this page is a work in progress  
-> for Qianxun Chen → if you want to unlock the second level without playing, edit `statistics.csv` and edit the first rank to MEI  
+> this page is a work in progress   
 > level 2 is approximately 70% done (september 15, 23:59)
 
 # Dangan (弾丸)
@@ -31,7 +30,7 @@ This project uses Pygame 2.6.1, and was coded using Python version 3.9. Download
 Make sure the files are organized as seen in this Repository and below under [Project Files](#project-files).  
 
 `3 Mac/Linux` Open the Terminal on your device and type 'cd ' before dragging the new folder into the Terminal.  
-`3 Windows` Open the folder and click on the address bar. Then type 'cmd' and hit Enter.  
+`3 Windows` Open the Command Prompt on your device and type 'cd ' before copy and pasting the folder directory into the command line.
 
 `4` Install the required dependencies by running the following command.  
 If pip gives an error on Mac or Linux, try using 'pip3 install -r requirements.txt'
