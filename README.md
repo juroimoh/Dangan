@@ -1,5 +1,4 @@
-> this page is a work in progress   
-> level 2 is approximately 70% done (september 15, 23:59)
+> Dangan is an unfinished project (level 2 is only 70% completed).
 
 # Dangan (弾丸)
 
